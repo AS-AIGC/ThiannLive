@@ -1,4 +1,10 @@
-# Live Translate
+# ThiannLive
+
+**Speak Freely. Understand Instantly.**
+
+Real-time multilingual captioning and AI translation for seamless global dialogue.
+
+The name comes from “Thiann” (聽), the Taiwanese Hokkien word for “to listen” and “to hear”.
 
 > 版本：1.0.0。以目前 Production 的 `12cfec5c9002da58e045a5de66b34b8ff79c7289` 為功能基準；RC1 驗收狀態與已知限制見[測試與驗收](docs/TESTING.md)。
 
@@ -33,8 +39,8 @@ supabase --version
 ### 2. 下載專案
 
 ```bash
-git clone https://github.com/AS-ITS/live-translate.git
-cd live-translate
+git clone https://github.com/AS-AIGC/ThiannLive.git
+cd ThiannLive
 ```
 
 如果已在專案目錄，可略過這一步。
@@ -118,4 +124,4 @@ npm run start
 - 作者暨維護者：Po-Chun Ruan（阮柏鈞），Academia Sinica（中央研究院）。
 - 著作權人：Academia Sinica。
 - 授權：MIT，詳見 [LICENSE](LICENSE)。
-- 儲存庫：[AS-ITS/live-translate](https://github.com/AS-ITS/live-translate.git)。
+- 儲存庫：[AS-AIGC/ThiannLive](https://github.com/AS-AIGC/ThiannLive.git)。

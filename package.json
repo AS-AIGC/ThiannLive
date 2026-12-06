@@ -1,5 +1,5 @@
 {
-  "name": "live-translate",
+  "name": "thiannlive",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -50,11 +50,11 @@
   "devDependencies": {
     "@playwright/test": "^1.61.1"
   },
-  "description": "Browser-based live speech translation and meeting subtitles with host-local recording and WebRTC viewer delivery.",
+  "description": "Real-time multilingual captioning and AI translation for seamless global dialogue",
   "author": "Po-Chun Ruan",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/AS-ITS/live-translate.git"
+    "url": "git+https://github.com/AS-AIGC/ThiannLive.git"
   }
 }
